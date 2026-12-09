@@ -4,28 +4,45 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nos producteurs — Les Pieds dans la Terre</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a href="#contenu">Aller au contenu</a>
 
-    <nav aria-label="Fil d’Ariane">
-    <ol>
-      <li><a href="index.html">Accueil</a></li>
-      <li><span aria-current="page">Les producteurs</span></li>
+    <header class="header">
+        <a class="logo" href="index.html">Les Pieds dans la Terre</a>
+        <button class="header__burger" popovertarget="menu">
+            <img src="icône/menu.svg" alt="" width="18" height="18">Menu</button>
+        <nav class="menu" popover id="menu" aria-label="Navigation principale">
+            <a class="logo menu__logo" href="index.html">Les Pieds dans la Terre</a>
+            <button class="menu__fermer" popovertarget="menu" popovertargetaction="hide">
+                Fermer <img src="icône/fermer.svg" alt="" width="18" height="18"></button>
+            <ul class="menu__liste">
+                <li class="menu__item"><a class="menu__lien" href="index.html">Accueil</a></li>
+                <li class="menu__item"><a class="menu__lien" href="producteurs.html" aria-current="page">Les producteurs</a></li>
+                <li class="menu__item"><a class="menu__lien" href="l-amap.html">L’AMAP</a></li>
+                <li class="menu__item"><a class="menu__lien" href="contact.html">Contact et adhésion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <nav class="fil" aria-label="Fil d’Ariane">
+    <ol class="fil__liste">
+      <li class="fil__item"><a class="fil__lien" href="index.html">Accueil</a></li>
+      <li class="fil__item"><span class="fil__courant" aria-current="page">Les producteurs</span></li>
     </ol>
     </nav>
-  <main>
-    <div>
-      <h1>Nos producteurs</h1>
-      <p>Chaque ferme est visitée par l’association avant la signature des contrats. Les prix sont fixés ensemble, producteurs et adhérents, une fois par an.</p>
+  <main class="main">
+    <div class="container">
+      <h1 class="page__titre">Nos producteurs</h1>
+      <p class="chapo">Chaque ferme est visitée par l’association avant la signature des contrats. Les prix sont fixés ensemble, producteurs et adhérents, une fois par an.</p>
 
       <!-- Vrai formulaire GET : fonctionne sans JavaScript -->
-      <form action="producteurs.html" method="get">
-        <fieldset>
-          <legend>Filtrer les producteurs</legend>
-          <div>
-            <label for="produit">Produit</label>
-            <select name="produit">
+      <form class="filtres" action="producteurs.html" method="get">
+        <fieldset class="filtres__groupe">
+          <legend class="filtres__legende">Filtrer les producteurs</legend>
+          <div class="filtres__champ">
+            <label class="filtres__label" for="produit">Produit</label>
+            <select class="filtres__select" name="produit">
               <option value="">Tous les produits</option>
               <option value="legumes">Légumes</option>
               <option value="fruits">Fruits</option>
@@ -35,51 +52,71 @@
               <option value="miel">Miel</option>
             </select>
           </div>
-          <div>
-            <label for="label">Label</label>
-            <select name="label">
+          <div class="filtres__champ">
+            <label class="filtres__label" for="label">Label</label>
+            <select class="filtres__select" name="label">
               <option value="">Tous les labels</option>
               <option value="bio">Agriculture biologique</option>
               <option value="sans-label">Plein air, sans label</option>
             </select>
           </div>
-          <button type="submit">Filtrer <img src="icône/fleche.svg" alt=""></button>
+          <button class="btn" type="submit">Filtrer <img class="btn__icone" src="icône/fleche.svg" alt=""></button>
         </fieldset>
       </form>
 
-      <h2>6 producteurs partenaires</h2>
-      <ul>
-        <li>
-          <img src="medias/item-1-la-ferme-du-grand-jardin.avif" alt="Cagette en bois remplie de salades et de choux frisés" width="640" height="480" loading="lazy">
-          <div>
-            <span>Légumes</span>
-            <h3><a href="ferme-du-grand-jardin.html">La Ferme du Grand Jardin</a></h3>
-            <p><img src="icône/lieu.svg" alt="">Bavans · 10 km</p>
-            <p><img src="icône/distinction.svg" alt="">Agriculture biologique</p>
+      <h2 class="liste__titre">6 producteurs partenaires</h2>
+      <ul class="cartes">
+        <li class="carte">
+          <img class="carte__image" src="medias/item-1-la-ferme-du-grand-jardin.avif" alt="Cagette en bois remplie de salades et de choux frisés" width="640" height="480" loading="lazy">
+          <div class="carte__corps">
+            <span class="tag">Légumes</span>
+            <h3 class="carte__titre"><a class="carte__lien" href="ferme-du-grand-jardin.html">La Ferme du Grand Jardin</a></h3>
+            <p class="meta"><img class="meta__icone" src="icône/lieu.svg" alt="">Bavans · 10 km</p>
+            <p class="meta"><img class="meta__icone" src="icône/distinction.svg" alt="">Agriculture biologique</p>
           </div>
         </li>
-        <li>
-          <img src="medias/item-2-le-verger-des-cotes.avif" alt="Cagettes de pommes alignées derrière un tracteur, entre deux rangs de pommiers" width="640" height="480" loading="lazy">
-          <div>
-            <span>Fruits</span>
-            <h3><a href="verger-des-cotes.html">Le Verger des Côtes</a></h3>
-            <p><img src="icône/lieu.svg" alt="">Hérimoncourt · 4 km</p>
-            <p><img src="icône/distinction.svg" alt="">Agriculture biologique</p>
+        <li class="carte">
+          <img class="carte__image" src="medias/item-2-le-verger-des-cotes.avif" alt="Cagettes de pommes alignées derrière un tracteur, entre deux rangs de pommiers" width="640" height="480" loading="lazy">
+          <div class="carte__corps">
+            <span class="tag">Fruits</span>
+            <h3 class="carte__titre"><a class="carte__lien" href="verger-des-cotes.html">Le Verger des Côtes</a></h3>
+            <p class="meta"><img class="meta__icone" src="icône/lieu.svg" alt="">Hérimoncourt · 4 km</p>
+            <p class="meta"><img class="meta__icone" src="icône/distinction.svg" alt="">Agriculture biologique</p>
           </div>
         </li>
-        <li>
-          <img src="medias/item-3-les-poules-de-melanie.avif" alt="Deux poules dans un pré, devant des chalets rouges et la montagne" width="640" height="480" loading="lazy">
-          <div>
-            <span>Œufs</span>
-            <h3><a href="producteurs.html#poules">Les Poules de Mélanie</a></h3>
-            <p><img src="icône/lieu.svg" alt="">Abbévillers · 8 km</p>
-            <p><img src="icône/distinction.svg" alt="">Plein air, sans label</p>
+        <li class="carte">
+          <img class="carte__image" src="medias/item-3-les-poules-de-melanie.avif" alt="Deux poules dans un pré, devant des chalets rouges et la montagne" width="640" height="480" loading="lazy">
+          <div class="carte__corps">
+            <span class="tag">Œufs</span>
+            <h3 class="carte__titre"><a class="carte__lien" href="producteurs.html#poules">Les Poules de Mélanie</a></h3>
+            <p class="meta"><img class="meta__icone" src="icône/lieu.svg" alt="">Abbévillers · 8 km</p>
+            <p class="meta"><img class="meta__icone" src="icône/distinction.svg" alt="">Plein air, sans label</p>
           </div>
         </li>
 
         <!-- Ajouter autres producteurs-->
       </ul>
-    </div>
-  </main>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__nom">Les Pieds dans la Terre</p>
+        <address class="footer__adresse">
+            <strong class="footer__titre">AMAP — Association pour le maintien d’une agriculture paysanne</strong>
+            <p class="footer__ligne">préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt</p>
+            <p class="footer__ligne">distribution chaque jeudi, 18 h – 19 h 30</p>
+            <a class="footer__lien" href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a>
+            <a class="footer__lien" href="tel:+33353010066">03 53 01 00 66</a>
+        </address>
+        <nav class="footer__nav" aria-label="Pied de page">
+            <ul class="footer__liste">
+                <li class="footer__item"><a class="footer__lien" href="producteurs.html">Les producteurs</a></li>
+                <li class="footer__item"><a class="footer__lien" href="l-amap.html">L’AMAP</a></li>
+                <li class="footer__item"><a class="footer__lien" href="contact.html">Contact et adhésion</a></li>
+                <li class="footer__item"><a class="footer__lien" href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+        <small class="footer__legal">© 2027 Les Pieds dans la Terre — association loi 1901</small>
+    </footer>
+
 </body>
 </html>

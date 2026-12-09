@@ -4,78 +4,118 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Le Verger des Côtes — Les Pieds dans la Terre</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav aria-label="Fil d’Ariane">
-    <ol>
-      <li><a href="index.html">Accueil</a></li>
-      <li><a href="producteurs.html">Les producteurs</a></li>
-      <li><span aria-current="page">Le Verger des Côtes</span></li>
+
+    <header class="header">
+        <a class="logo" href="index.html">Les Pieds dans la Terre</a>
+        <button class="header__burger" popovertarget="menu">
+            <img src="icône/menu.svg" alt="" width="18" height="18">Menu</button>
+        <nav class="menu" popover id="menu" aria-label="Navigation principale">
+            <a class="logo menu__logo" href="index.html">Les Pieds dans la Terre</a>
+            <button class="menu__fermer" popovertarget="menu" popovertargetaction="hide">
+                Fermer <img src="icône/fermer.svg" alt="" width="18" height="18"></button>
+            <ul class="menu__liste">
+                <li class="menu__item"><a class="menu__lien" href="index.html">Accueil</a></li>
+                <li class="menu__item"><a class="menu__lien" href="producteurs.html" aria-current="page">Les producteurs</a></li>
+                <li class="menu__item"><a class="menu__lien" href="l-amap.html">L’AMAP</a></li>
+                <li class="menu__item"><a class="menu__lien" href="contact.html">Contact et adhésion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <nav class="fil" aria-label="Fil d’Ariane">
+    <ol class="fil__liste">
+      <li class="fil__item"><a class="fil__lien" href="index.html">Accueil</a></li>
+      <li class="fil__item"><a class="fil__lien" href="producteurs.html">Les producteurs</a></li>
+      <li class="fil__item"><span class="fil__courant" aria-current="page">Le Verger des Côtes</span></li>
     </ol>
     </nav>
-  <main>
-    <article>
-      <p>Fruits</p>
-      <h1>Le Verger des Côtes</h1>
-      <p>Pommes, poires, cerises et mirabelles : Bernard entretient un verger de 400 arbres sur les côtes d’Hérimoncourt, dont des variétés anciennes qu’on ne trouve plus ailleurs.</p>
+  <main class="main">
+    <article class="fiche">
+      <p class="tag fiche__tag">Fruits</p>
+      <h1 class="fiche__titre">Le Verger des Côtes</h1>
+      <p class="chapo">Pommes, poires, cerises et mirabelles : Bernard entretient un verger de 400 arbres sur les côtes d’Hérimoncourt, dont des variétés anciennes qu’on ne trouve plus ailleurs.</p>
 
-      <section>
-        <img src="medias/item-2-le-verger-des-cotes.avif" alt="Cagettes de pommes alignées derrière un tracteur, entre deux rangs de pommiers" width="640" height="480">
-        <p>Le verger après la récolte d’automne.</p>
+      <section class="fiche__photo">
+        <img class="fiche__image" src="medias/item-2-le-verger-des-cotes.avif" alt="Cagettes de pommes alignées derrière un tracteur, entre deux rangs de pommiers" width="640" height="480">
+        <p class="fiche__legende">Le verger après la récolte d’automne.</p>
         </section>
 
-      <dl>
-        <dt>Produits</dt>
-        <dd>fruits de saison et jus de pomme</dd>
-        <dt>Distance</dt>
-        <dd>4 km de Seloncourt</dd>
-        <dt>Livraison</dt>
-        <dd>un jeudi sur deux, de juin à mars</dd>
-        <dt>Label</dt>
-        <dd>agriculture biologique</dd>
-        <dt>Panier</dt>
-        <dd>12 € la livraison</dd>
+      <dl class="fiche__infos">
+        <dt class="fiche__terme">Produits</dt>
+        <dd class="fiche__valeur">fruits de saison et jus de pomme</dd>
+        <dt class="fiche__terme">Distance</dt>
+        <dd class="fiche__valeur">4 km de Seloncourt</dd>
+        <dt class="fiche__terme">Livraison</dt>
+        <dd class="fiche__valeur">un jeudi sur deux, de juin à mars</dd>
+        <dt class="fiche__terme">Label</dt>
+        <dd class="fiche__valeur">agriculture biologique</dd>
+        <dt class="fiche__terme">Panier</dt>
+        <dd class="fiche__valeur">12 € la livraison</dd>
       </dl>
-      <a>Demander un contrat <img src="icône/fleche.svg" alt=""></a>
+      <a class="btn" href="contact.html">Demander un contrat <img class="btn__icone" src="icône/fleche.svg" alt=""></a>
 
-      <section>
+      <section class="fiche__saisons">
         <h2>Au fil des saisons</h2>
-        <ul>
-        <li>Été : cerises, puis mirabelles et quetsches</li>
-        <li>Automne : pommes et poires, une vingtaine de variétés</li>
-        <li>Hiver : pommes de garde et jus pressé à la ferme</li>
-        <li>Printemps : pas de fruits, le verger est en fleurs</li>
+        <ul class="saisons">
+        <li class="saisons__item"><img class="saisons__icone" src="icône/coche.svg" alt="">Été : cerises, puis mirabelles et quetsches</li>
+        <li class="saisons__item"><img class="saisons__icone" src="icône/coche.svg" alt="">Automne : pommes et poires, une vingtaine de variétés</li>
+        <li class="saisons__item"><img class="saisons__icone" src="icône/coche.svg" alt="">Hiver : pommes de garde et jus pressé à la ferme</li>
+        <li class="saisons__item"><img class="saisons__icone" src="icône/coche.svg" alt="">Printemps : pas de fruits, le verger est en fleurs</li>
         </ul>
       </section>
 
-      <section>
+      <section class="fiche__visite">
         <h3>Visiter la ferme</h3>
         <p>Chaque automne, Bernard ouvre son verger pour une journée de cueillette et de pressage. Apportez vos bouteilles.</p>
       </section>
 
-      <section>
+      <section class="fiche__galerie">
         <h2>En images</h2>
-        <ul>
-        <li><img src="medias/fiche-2-galerie-1.avif" alt="Pommes rouges dans une cagette en bois, sur un lit de paille" width="400" height="400" loading="lazy"></li>
-        <li><img src="medias/fiche-2-galerie-2.avif" alt="Carafe de jus de pomme à côté de pommes entières et coupées" width="400" height="400" loading="lazy"></li>
+        <ul class="galerie">
+        <li class="galerie__item"><img class="galerie__image" src="medias/fiche-2-galerie-1.avif" alt="Pommes rouges dans une cagette en bois, sur un lit de paille" width="400" height="400" loading="lazy"></li>
+        <li class="galerie__item"><img class="galerie__image" src="medias/fiche-2-galerie-2.avif" alt="Carafe de jus de pomme à côté de pommes entières et coupées" width="400" height="400" loading="lazy"></li>
         </ul>
       </section>
 
-      <section>
+      <section class="fiche__autre">
         <h2>Un autre producteur ?</h2>
-        <ul>
-        <li>
-          <img src="medias/item-1-la-ferme-du-grand-jardin.avif" alt="Cagette en bois remplie de salades et de choux frisés" width="640" height="480" loading="lazy">
-          <div>
-            <span>Légumes</span>
-            <h3><a href="ferme-du-grand-jardin.html">La Ferme du Grand Jardin</a></h3>
-            <p><img src="icône/lieu.svg" alt="">Bavans · 10 km</p>
-            <p><img src="icône/distinction.svg" alt="">Agriculture biologique</p>
+        <ul class="cartes">
+        <li class="carte">
+          <img class="carte__image" src="medias/item-1-la-ferme-du-grand-jardin.avif" alt="Cagette en bois remplie de salades et de choux frisés" width="640" height="480" loading="lazy">
+          <div class="carte__corps">
+            <span class="tag">Légumes</span>
+            <h3 class="carte__titre"><a class="carte__lien" href="ferme-du-grand-jardin.html">La Ferme du Grand Jardin</a></h3>
+            <p class="meta"><img class="meta__icone" src="icône/lieu.svg" alt="">Bavans · 10 km</p>
+            <p class="meta"><img class="meta__icone" src="icône/distinction.svg" alt="">Agriculture biologique</p>
           </div>
         </li>
         </ul>
       </section>
     </article>
   </main>
+
+<footer class="footer">
+  <p class="footer__nom">Les Pieds dans la Terre</p>
+  <address class="footer__adresse">
+    <strong class="footer__titre">AMAP — Association pour le maintien d’une agriculture paysanne</strong>
+    <p class="footer__ligne">préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt</p>
+    <p class="footer__ligne">distribution chaque jeudi, 18 h – 19 h30</p>
+    <a class="footer__lien" href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a>
+    <a class="footer__lien" href="tel:+33353010066">03 53 01 00 66</a>
+  </address>
+  <nav class="footer__nav" aria-label="Pied de page">
+    <ul class="footer__liste">
+    <li class="footer__item"><a class="footer__lien" href="producteurs.html">Les producteurs</a></li>
+    <li class="footer__item"><a class="footer__lien" href="l-amap.html">L’AMAP</a></li>
+    <li class="footer__item"><a class="footer__lien" href="contact.html">Contact et adhésion</a></li>
+    <li class="footer__item"><a class="footer__lien" href="mentions-legales.html">Mentions légales</a></li>
+    </ul>
+  </nav>
+  <small class="footer__legal">© 2027 Les Pieds dans la Terre — association loi 1901</small>
+</footer>
+
 </body>
 </html>
