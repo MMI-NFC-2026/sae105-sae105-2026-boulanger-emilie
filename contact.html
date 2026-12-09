@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact et adhésion — Les Pieds dans la Terre</title>
+</head>
+<body>
+    <nav aria-label="Fil d’Ariane">
+    <ol>
+      <li><a href="index.html">Accueil</a></li>
+      <li><span aria-current="page">Contact et adhésion</span></li>
+    </ol>
+    </nav>
+  <main>
+    <div>
+      <h1>Contact et adhésion</h1>
+      <p>Une question sur un contrat, une envie de visiter une ferme, de rejoindre l’équipe? Écrivez-nous, ou passez un jeudi à la distribution.</p>
+
+      <form action="#" method="post">
+        <div>
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="courriel">Courriel</label>
+          <input type="email" id="courriel" name="courriel" autocomplete="email" inputmode="email" required aria-describedby="aide-courriel">
+          <small id="aide-courriel">Pour vous répondre — jamais transmis.</small>
+        </div>
+        <div>
+          <label for="tel">Téléphone (facultatif)</label>
+          <input type="tel" id="tel" name="telephone" autocomplete="tel" inputmode="tel">
+        </div>
+        <div>
+          <label for="objet">Objet</label>
+          <select id="objet" name="objet" required>
+            <option value="">Choisir un objet</option>
+            <option>Demander un contrat</option>
+            <option>Adhésion</option>
+            <option>Visiter une ferme</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <div>
+          <input type="checkbox" id="rgpd" name="rgpd" required>
+          <label for="rgpd">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+        </div>
+        <button type="submit">Envoyer le message <img src="icône/fleche.svg" alt=""></button>
+      </form>
+
+      <section>
+        <h2>Nous trouver</h2>
+        <address>
+          <span><img src="icône/lieu.svg" alt="">préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt</span>
+          <span><img src="icône/horloge.svg" alt="">distribution chaque jeudi, 18 h – 19 h 30</span>
+          <a href="mailto:amap@piedsdanslaterre.fr"><img src="icône/courriel.svg" alt="">amap@piedsdanslaterre.fr</a>
+          <a href="tel:+33353010066"><img src="icône/telephone.svg" alt="">03 53 01 00 66</a>
+        </address>
+        <img src="medias/plan-acces.avif" alt="Plan d’accès : le préau de l’école des Cerisiers, rue des Griottiers à Seloncourt" width="640" height="480" loading="lazy">
+      </section>
+    </div>
+  </main>
+</body>
+</html>

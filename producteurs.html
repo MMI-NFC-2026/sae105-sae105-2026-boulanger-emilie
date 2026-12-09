@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nos producteurs — Les Pieds dans la Terre</title>
+</head>
+<body>
+  <a href="#contenu">Aller au contenu</a>
+
+    <nav aria-label="Fil d’Ariane">
+    <ol>
+      <li><a href="index.html">Accueil</a></li>
+      <li><span aria-current="page">Les producteurs</span></li>
+    </ol>
+    </nav>
+  <main>
+    <div>
+      <h1>Nos producteurs</h1>
+      <p>Chaque ferme est visitée par l’association avant la signature des contrats. Les prix sont fixés ensemble, producteurs et adhérents, une fois par an.</p>
+
+      <!-- Vrai formulaire GET : fonctionne sans JavaScript -->
+      <form action="producteurs.html" method="get">
+        <fieldset>
+          <legend>Filtrer les producteurs</legend>
+          <div>
+            <label for="produit">Produit</label>
+            <select name="produit">
+              <option value="">Tous les produits</option>
+              <option value="legumes">Légumes</option>
+              <option value="fruits">Fruits</option>
+              <option value="oeufs">Œufs</option>
+              <option value="pain">Pain</option>
+              <option value="fromages">Fromages</option>
+              <option value="miel">Miel</option>
+            </select>
+          </div>
+          <div>
+            <label for="label">Label</label>
+            <select name="label">
+              <option value="">Tous les labels</option>
+              <option value="bio">Agriculture biologique</option>
+              <option value="sans-label">Plein air, sans label</option>
+            </select>
+          </div>
+          <button type="submit">Filtrer <img src="icône/fleche.svg" alt=""></button>
+        </fieldset>
+      </form>
+
+      <h2>6 producteurs partenaires</h2>
+      <ul>
+        <li>
+          <img src="medias/item-1-la-ferme-du-grand-jardin.avif" alt="Cagette en bois remplie de salades et de choux frisés" width="640" height="480" loading="lazy">
+          <div>
+            <span>Légumes</span>
+            <h3><a href="ferme-du-grand-jardin.html">La Ferme du Grand Jardin</a></h3>
+            <p><img src="icône/lieu.svg" alt="">Bavans · 10 km</p>
+            <p><img src="icône/distinction.svg" alt="">Agriculture biologique</p>
+          </div>
+        </li>
+        <li>
+          <img src="medias/item-2-le-verger-des-cotes.avif" alt="Cagettes de pommes alignées derrière un tracteur, entre deux rangs de pommiers" width="640" height="480" loading="lazy">
+          <div>
+            <span>Fruits</span>
+            <h3><a href="verger-des-cotes.html">Le Verger des Côtes</a></h3>
+            <p><img src="icône/lieu.svg" alt="">Hérimoncourt · 4 km</p>
+            <p><img src="icône/distinction.svg" alt="">Agriculture biologique</p>
+          </div>
+        </li>
+        <li>
+          <img src="medias/item-3-les-poules-de-melanie.avif" alt="Deux poules dans un pré, devant des chalets rouges et la montagne" width="640" height="480" loading="lazy">
+          <div>
+            <span>Œufs</span>
+            <h3><a href="producteurs.html#poules">Les Poules de Mélanie</a></h3>
+            <p><img src="icône/lieu.svg" alt="">Abbévillers · 8 km</p>
+            <p><img src="icône/distinction.svg" alt="">Plein air, sans label</p>
+          </div>
+        </li>
+
+        <!-- Ajouter autres producteurs-->
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
