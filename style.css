@@ -592,8 +592,8 @@ li:has(> img + div) {
 }
 .carte:nth-child(even),
 li:has(> img + div):nth-child(even) { --incline: 1deg; }
-.carte:nth-child(3n),
-li:has(> img + div):nth-child(3n) { --incline: -0.7deg; }
+.carte:nth-child(6n+3),
+li:has(> img + div):nth-child(6n+3) { --incline: -0.7deg; }
 
 .carte:focus-within,
 li:has(> img + div):focus-within {
@@ -653,6 +653,13 @@ p > img[alt=""] {
   height: 1.2rem;
   flex: none;
   filter: brightness(0) saturate(100%) invert(10%) sepia(24%) saturate(1874%) hue-rotate(213deg) brightness(93%) contrast(98%);
+}
+/* Cartes producteurs : icônes et texte des deux lignes en « texte doux » (#554e66) */
+.carte .meta,
+li > img + div p { color: var(--c-texte-doux); }
+.carte .meta__icone,
+li > img + div p > img {
+  filter: brightness(0) saturate(100%) invert(58%) sepia(13%) saturate(1916%) hue-rotate(215deg) brightness(33%) contrast(60%);
 }
 
 @media (min-width: 40rem) {
@@ -1251,3 +1258,41 @@ footer small {
   li:is(:hover, :focus-within),
   main ol > li:hover::before { translate: none !important; scale: none !important; }
 }
+
+/* ==========================================================================
+   Page L’AMAP : tarifs des contrats
+   ========================================================================== */
+main > div:first-child > section.tarifs { max-width: none; margin-top: 3.5rem; }
+.tarifs__titre { max-width: 28ch; }
+
+.tableau {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid var(--c-bordure);
+  border-radius: var(--rayon-l);
+}
+.tableau__table {
+  width: 100%;
+  min-width: 36rem; /* sous cette largeur, le tableau défile dans son cadre */
+  border-collapse: collapse;
+  font-family: var(--f-texte);
+  font-size: var(--taille-m);
+  text-align: left;
+}
+.tableau__table th,
+.tableau__table td { padding: 0.9rem 1.25rem; vertical-align: middle; }
+.tableau__table thead th {
+  font-size: var(--taille-s);
+  font-weight: 700;
+  color: var(--c-titre);
+  background: var(--c-accent-jaune);
+}
+.tableau__table tbody th { font-weight: 700; color: var(--c-titre); }
+.tableau__table tbody td { color: var(--c-texte-doux); }
+.tableau__table tbody tr + tr { border-top: 1px solid var(--c-bordure); }
+.tableau__table tbody tr:hover { background: var(--c-fond); }
+.tableau__prix { text-align: right !important; white-space: nowrap; }
+.tableau__table td.tableau__total { font-weight: 700; color: var(--c-cta); }
+.tableau:focus-visible { outline: 3px solid var(--c-cta); outline-offset: 3px; }
+
+.tarifs__note { margin: 1rem 0 0; max-width: none; font-size: var(--taille-s); color: var(--c-texte-doux); }
