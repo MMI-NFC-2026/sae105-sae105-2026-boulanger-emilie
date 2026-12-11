@@ -1509,3 +1509,4 @@ body:has(.visionneuse[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .visionneuse, .visionneuse::backdrop, .visionneuse__btn, .photo-agrandir::after { transition: none; }
 }
+

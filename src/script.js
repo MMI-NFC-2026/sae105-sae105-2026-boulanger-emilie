@@ -35,9 +35,10 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
   majBoutons();
 });
 
-
 /* ==========================================================================
-   Visionneuse de photos (fiches producteurs)
+   Visionneuse de photos (fiches producteurs) — R112, ticket #3
+   Pages où on la voit : ferme-du-grand-jardin.html et verger-des-cotes.html
+   (photo principale + galerie « En images »).
    Amélioration progressive : sans JavaScript, les photos restent de simples
    images. Les images à agrandir portent l’attribut data-agrandir ; si une
    version plus grande existe, on l’indique avec data-grand="chemin.avif".
