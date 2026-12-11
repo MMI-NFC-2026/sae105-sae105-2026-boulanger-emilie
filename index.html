@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Les Pieds dans la Terre — AMAP à Seloncourt</title>
   <link rel="stylesheet" href="style.css">
+  <script src="src/script.js" defer></script>
 </head>
 <body>
 
@@ -48,7 +49,8 @@
       <div class="container">
         <h2 class="section__titre">Nos producteurs</h2>
         <p>Six fermes, toutes à moins de 20&nbsp;km de Seloncourt. Vous choisissez les contrats qui vous conviennent.</p>
-        <ul class="cartes">
+        <div class="carousel" data-carousel role="region" aria-roledescription="carrousel" aria-label="Nos producteurs">
+        <ul class="cartes carousel__piste">
           <li class="carte">
             <img class="carte__image" src="medias/item-1-la-ferme-du-grand-jardin.avif" alt="Cagette en bois remplie de salades et de choux frisés" width="640" height="480" loading="lazy">
             <div class="carte__corps">
@@ -77,6 +79,15 @@
             </div>
           </li>
         </ul>
+        <div class="carousel__commandes" hidden>
+          <button class="carousel__btn carousel__btn--precedent" type="button" aria-label="Producteur précédent">
+            <img src="icône/fleche.svg" alt="" width="20" height="20">
+          </button>
+          <button class="carousel__btn carousel__btn--suivant" type="button" aria-label="Producteur suivant">
+            <img src="icône/fleche.svg" alt="" width="20" height="20">
+          </button>
+        </div>
+        </div>
         <p class="section__pied"><a class="btn btn--contour" href="producteurs.html">Les 6 producteurs <img class="btn__icone" src="icône/fleche.svg" alt=""></a></p>
       </div>
     </section>

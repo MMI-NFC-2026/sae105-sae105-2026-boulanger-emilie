@@ -1296,3 +1296,66 @@ main > div:first-child > section.tarifs { max-width: none; margin-top: 3.5rem; }
 .tableau:focus-visible { outline: 3px solid var(--c-cta); outline-offset: 3px; }
 
 .tarifs__note { margin: 1rem 0 0; max-width: none; font-size: var(--taille-s); color: var(--c-texte-doux); }
+
+
+/* ==========================================================================
+   Carrousel des producteurs (accueil)
+   Actif seulement si script.js a ajouté .carousel--actif
+   ========================================================================== */
+.carousel--actif .carousel__piste {
+  display: flex;
+  gap: 1.5rem;
+  /* marges internes pour que ombres et cartes inclinées ne soient pas coupées */
+  padding: 2rem 0.75rem 3rem;
+  margin: -1rem -0.75rem -1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0.75rem;
+  scrollbar-width: none;
+}
+.carousel--actif .carousel__piste::-webkit-scrollbar { display: none; }
+.carousel--actif .carousel__piste > .carte {
+  flex: 0 0 85%;
+  scroll-snap-align: start;
+}
+@media (min-width: 40rem) {
+  .carousel--actif .carousel__piste > .carte { flex-basis: calc(50% - 0.75rem); }
+}
+
+.carousel__commandes {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  margin-bottom: 2.5rem; /* espace avant « Les 6 producteurs » */
+}
+.carousel__commandes[hidden] { display: none; }
+
+.carousel__btn {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  background: var(--c-cta);
+  border: 2px solid var(--c-cta);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: rotate 0.25s var(--rebond), background-color 0.2s, border-color 0.2s, opacity 0.2s;
+}
+.carousel__btn img {
+  width: 1.25rem;
+  height: 1.25rem;
+  filter: brightness(0) invert(1);
+}
+.carousel__btn--precedent img { transform: scaleX(-1); } /* même flèche, retournée */
+.carousel__btn:hover:not(:disabled) {
+  background: var(--c-titre);
+  border-color: var(--c-titre);
+  rotate: -8deg;
+}
+.carousel__btn:disabled { opacity: 0.35; cursor: default; }
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel--actif .carousel__piste { scroll-behavior: auto; }
+}
