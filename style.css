@@ -1120,15 +1120,16 @@ main > div:last-child > section + section li {
   font-weight: 600;
   font-size: var(--taille-s);
   color: var(--c-titre);
-  background: #e6e6e6;
-  border: 0;
+  background: #fff;
+  border: 1px solid var(--c-bordure);
   border-radius: 0.75rem;
 }
 .partenaires__item img,
 main > div:last-child > section + section li img {
-  width: 2rem;
-  height: 2rem;
-  filter: brightness(0) saturate(100%) invert(21%) sepia(87%) saturate(4215%) hue-rotate(259deg) brightness(87%) contrast(94%);
+  width: 100%;
+  height: 5rem;
+  object-fit: contain; /* logo entier, jamais rogné */
+  filter: none;
 }
 
 /* ==========================================================================
